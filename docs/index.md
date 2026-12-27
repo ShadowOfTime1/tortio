@@ -14,7 +14,7 @@ Recipe scaling for cake makers — by size, by weight, by tier.
 - Three scale modes: by volume (sponge, cream), by area (icing, syrup), fixed (decor).
 - Local-first: your recipes live on your device. Optional Google Drive backup.
 - Quick calculator without a recipe: weight, size, another pan.
-- No ads. No tracking.
+- No ads. Anonymous usage counters only if you agree.
 
 ## Get it
 
