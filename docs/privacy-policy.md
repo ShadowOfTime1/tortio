@@ -6,7 +6,7 @@ permalink: /privacy-policy/
 
 # Privacy Policy — Tortio
 
-**Effective:** December 27, 2026
+**Effective:** January 1, 2027
 **Developer:** Roman Karpenko ([roman.karpenk@gmail.com](mailto:roman.karpenk@gmail.com))
 
 Tortio is a recipe scaling app for cake makers. This page describes what data the app handles and how.
@@ -19,7 +19,7 @@ Tortio is a recipe scaling app for cake makers. This page describes what data th
 
 If you agree, when you leave the app it sends to our server:
 
-- how many times you opened the app, a recipe, a new recipe, the calculator and its modes, cost, prices and settings;
+- how many times you opened the app, a recipe, “Start baking”, a new recipe, the calculator and its modes, cost, prices and settings;
 - how many times you scaled, saved, cooked or shared a recipe, made a PDF, opened the shopping list, pasted a recipe as text and whether it could be read;
 - the app version;
 - once a day, roughly how many days have passed since you agreed: 0, 1, 2–6, 7–13, 14–29 or 30 or more.
@@ -38,7 +38,7 @@ The server adds everyone's numbers into daily totals. Individual messages are no
 
 ### Everything else
 
-Your recipes, photos, ratings, ingredient prices, packaging and decoration costs, markup and settings live **on your device**, in the app's storage.
+Your recipes, photos, ratings, notes after baking, “weighed” and “bought” marks, ingredient prices, packaging and decoration costs, markup and settings live **on your device**, in the app's storage.
 
 If you e-mail us, we use your address only to reply and will delete the correspondence if you ask.
 
@@ -49,7 +49,7 @@ If you e-mail us, we use your address only to reply and will delete the correspo
 If you connect Google Drive in Settings, Tortio will:
 
 - Ask for your Google e-mail address and basic profile. They are used to sign in and show the connected account, and are not sent to us.
-- Save your recipes and, if you entered them, ingredient prices, currency, markup, packaging and decoration costs to the app's hidden folder in **your own Google Drive**. Photos are not included.
+- Save your recipes with notes after baking and, if you entered them, ingredient prices, currency, markup, packaging and decoration costs to the app's hidden folder in **your own Google Drive**. Photos are not included.
 - Read the copy when you choose to restore your data.
 
 Data is sent over HTTPS. Tortio uses the **`drive.appdata`** permission only and cannot see any other files in your Drive.
@@ -78,7 +78,7 @@ These servers receive your IP address and ordinary request data, same as opening
 
 You take recipe photos with the camera or pick them from the gallery, and they are stored in the app. Tortio does not upload them to our server or to the Google Drive copy. They may be part of Android backup (see above).
 
-When you choose to, you can send recipes as a file, text or PDF to an app you pick. Prices are included in the file only if you choose "With prices".
+When you choose to, you can send recipes as a file, text or PDF to an app you pick. Prices and notes after baking are included in the file only if you choose "Add" ("With prices" before version 0.5.1).
 
 ## Your rights
 
