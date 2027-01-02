@@ -23,8 +23,8 @@ Recipe scaling for cake makers — by size, by weight, by tier.
 
 ## Documentation
 
-- [Privacy Policy](privacy-policy.md) (English)
-- [Политика конфиденциальности](privacy-policy-ru.md) (Русский)
+- [Privacy Policy](https://tortio.ru/app/privacy/en/) (English)
+- [Политика конфиденциальности](https://tortio.ru/app/privacy/) (Русский)
 
 ## Author
 
